@@ -385,7 +385,7 @@ export const musicConfig = {
     { sid: "3457784222", title: "岩滩火山", artist: "时光乐旅" },
     { sid: "1463288624", title: "Five Hundred Miles", artist: "朱家瑞" },
     { sid: "3451632646", title: "La La Land", artist: "VOLT/Distress" },
-    { sid: "1468590447", title: "City Of Stars", artist: "景枫淇/条鱼" },
+    { sid: "1468590447", title: "City of Stars", artist: "景枫淇/条鱼" },
     { sid: "1392908905", title: "River Flows In You(纯钢琴)", artist: "愚人幽篁里" },
     { sid: "2645372356", title: "Windy Hill 风之谷（钢琴）", artist: "薛湘灵" },
   ],
