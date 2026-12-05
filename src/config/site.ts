@@ -388,6 +388,7 @@ export const musicConfig = {
     { sid: "1468590447", title: "City of Stars", artist: "景枫淇/条鱼" },
     { sid: "1327620611", title: "River Flows in You(纯钢琴)", artist: "愚人幽篁里" },
     { sid: "2645372356", title: "Windy Hill 风之谷（钢琴）", artist: "薛湘灵" },
+    { sid: "2648883631", title: "一路生花", artist: "温奕心" },
   ],
 };
 
