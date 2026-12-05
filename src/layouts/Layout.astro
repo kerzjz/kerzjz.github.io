@@ -33,7 +33,7 @@ interface Props {
 const {
   title,
   description,
-  image = seoConfig.defaultImage,
+  image: imageProp,
   categoryName = null,
   tagName = null,
   post = null,
@@ -43,6 +43,10 @@ const {
   isAboutPage = false,
   isArticle = false,
 } = Astro.props;
+
+// 空字符串（如文章未配置 img）需回退到 site.ts 配置的默认图，
+// 解构默认值只对 undefined 生效，对 '' 不生效
+const image = imageProp || seoConfig.defaultImage;
 
 const pageTitle = title 
   ? `${title}${seoConfig.titleTemplate}` 
