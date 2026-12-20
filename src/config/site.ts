@@ -390,6 +390,7 @@ export const musicConfig = {
     { sid: "2645372356", title: "Windy Hill 风之谷（钢琴）", artist: "薛湘灵" },
     { sid: "2648883631", title: "一路生花", artist: "温奕心" },
     { sid: "569200212", title: "一荤一素", artist: "毛不易" },
+    { sid: "454222589", title: "卡农", artist: "Jason Piano" },
   ],
 };
 
