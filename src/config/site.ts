@@ -11,7 +11,7 @@ export const siteConfig = {
   /** 站点副标题（用 "/" 分隔多句，首页打字动画会轮流展示） */
   subtitle: "HI I AM KERZJZ / KZ AND YOU",
   /** 站点描述（用于 SEO 和社交分享） */
-  description: "Ker ZJZ",
+  description: "Ker ZJZ的博客，一个开发者、创造者的博客，技术[Web/AI]・艺术与文化[钢琴/设计]・游戏[Minecraft]・经济",
   /** 作者名 */
   author: "Ker ZJZ",
   /** 站点 URL（影响 Canonical、Sitemap、OG、RSS 等所有绝对链接） */
@@ -186,7 +186,7 @@ export const seoConfig = {
   /** 默认 OG 图片 URL */
   defaultImage: "/images/big.webp",
   /** SEO 关键词 */
-  keywords: ["Ker ZJZ", "blog", "科技", "艺术与文化", "经济"],
+  keywords: ["Ker ZJZ", "blog", "科技", "艺术与文化", "游戏", "经济", "开发者", "创造者"],
   /** robots meta 内容 */
   robots: "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
 };
