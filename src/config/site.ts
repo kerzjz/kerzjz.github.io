@@ -377,7 +377,7 @@ export const musicConfig = {
     { sid: "1476239407", title: "所念皆星河", artist: "房东的猫" },
     { sid: "371362", title: "小跳蛙", artist: "青蛙乐队" },
     { sid: "1473228889", title: "给某某丨《某某》广播剧第一季主题曲", artist: "陈亦洺/马里奥（Mario）" },
-    { sid: "1869136936", title: "又将盛夏丨《某某》广播剧第二季主题曲", artist: "陈亦洺/马里奥（Mario）" },
+//    { sid: "1869136936", title: "又将盛夏丨《某某》广播剧第二季主题曲", artist: "陈亦洺/马里奥（Mario）" }, //不知道为什么网易不给放
     { sid: "2615459226", title: "第七年丨《某某》广播剧第一季600w播放纪念·主题曲", artist: "陈亦洺" },
     { sid: "3362530581", title: "正年少丨《某某》广播剧破亿纪念曲", artist: "陈亦洺/柏鹿/动点/Mario" },
     { sid: "1944644041", title: "夏夜灯塔丨小说《某某》官方主题曲", artist: "沈以诚" },
@@ -388,7 +388,7 @@ export const musicConfig = {
     { sid: "1468590447", title: "City of Stars", artist: "景枫淇/条鱼" },
     { sid: "1327620611", title: "River Flows in You(纯钢琴)", artist: "愚人幽篁里" },
     { sid: "2645372356", title: "Windy Hill 风之谷（钢琴）", artist: "薛湘灵" },
-    { sid: "2648883631", title: "一路生花", artist: "温奕心" },
+//    { sid: "2648883631", title: "一路生花", artist: "温奕心" }, //同上
     { sid: "569200212", title: "一荤一素", artist: "毛不易" },
     { sid: "454222589", title: "卡农", artist: "Jason Piano" },
   ],
